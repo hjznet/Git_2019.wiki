@@ -25,4 +25,4 @@ https://www.runoob.com/git/git-tag.html
 
 `git log --oneline --decorate --graph` can help.  
 
-The aim of using tag is to make search the log/commit version more convenient.
+The aim of using tag is to make search the log/commit version more convenient.  
