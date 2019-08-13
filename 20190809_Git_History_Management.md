@@ -13,4 +13,16 @@ https://www.runoob.com/git/git-commit-history.html
 ### Reference
 https://www.runoob.com/git/git-tag.html
 ### Notes
-`git tag -a v1.0`
+`git tag -a v1.0`   
+> *   d5e9fc2 (HEAD -> master) Merge branch 'change_site'  
+|\    
+| * 7774248 (change_site) changed the runoob.php  
+* | c68142b 修改代码  
+|/    
+* c1501a2 removed test.txt、add runoob.php  
+* 3e92c19 add test.txt  
+* 3b58100 第一次版本提交  
+
+`git log --oneline --decorate --graph` can help.  
+
+The aim of using tag is to make search the log/commit version more convenient.
