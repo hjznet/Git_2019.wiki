@@ -18,7 +18,7 @@ Then open www.github.com in browser and add your ssh public key into the ssh key
 `git remote` check up your remote repositories.  
 There will have some questions if your ssh pubic key have some problems. For example, if you have problems when you adding ssh public keys into github, you won't create or enter a remote repository successfully.  
 I once couldn't create a new ssh key because of the wrong format I submitted. After I made a difference, there's no trouble left.  
-`git fetch $REMOTE_REPO_NAME` help to get remote repository down. 
+`git fetch $REMOTE_REPO_NAME` help to get remote repository down.   
 `git merge $REMOTE_REPO_NAME/$LOCAL_REPO_NAME` help to merge the remote and the local together.  
 If we had do some operations to files no matter in the local or in the remote, we can use the former two instructions.  
 For example, if we change the content of README.md, we can find changes of it.  
