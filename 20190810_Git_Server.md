@@ -8,4 +8,4 @@ Practise the instructions learned and tested before.
 After installation, add a git user and the user group for git running.  
 `groupadd git`  
 `useradd git -g git`  
-And as I mentioned before in $Reference 2,
+And as I mentioned before in $Reference 2, we should 
