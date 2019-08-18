@@ -8,4 +8,7 @@ Practise the instructions learned and tested before.
 After installation, add a git user and the user group for git running.  
 `groupadd git`  
 `useradd git -g git`  
-And as I mentioned before in $Reference 2, we should 
+And as I mentioned before in $Reference 2, we got the ssh public key at first, then we went on.  
+As well, the turn of getting key and initialize the git repository doesn't matter much.  
+Then, after initializing the repository, we can make new branches, create or edit files now, and git clone from remote repositories.  
+That's all.
